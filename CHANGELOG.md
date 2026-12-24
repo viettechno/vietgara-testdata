@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Rename the feature gate of the supplier user `supplieruser1` from `phase-18` to `phase-19` after Phase 15 (Small Shops) was inserted (Vision & Scope, December 24, 2026). No consumer reads the value, only that `requires` is set.
 - Rename the feature gate of the supplier user `supplieruser1` from `phase-17` to `phase-18` after the phases were renumbered (Release Plan, November 10, 2026). No consumer reads the value, only that `requires` is set.
 
 ## 0.3.0 — Release 6.0
