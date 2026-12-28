@@ -10,7 +10,10 @@ permissions:
 
 jobs:
   test-typescript:
-    runs-on: ubuntu-latest
+    # Default github runner
+    # runs-on: ubuntu-latest
+    # Self-hosted runner on buildpulse
+    runs-on: bp-ubuntu-latest-x64-2x
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -22,7 +25,10 @@ jobs:
       - run: npm test
 
   test-go:
-    runs-on: ubuntu-latest
+    # Default github runner
+    # runs-on: ubuntu-latest
+    # Self-hosted runner on buildpulse
+    runs-on: bp-ubuntu-latest-x64-2x
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-go@v7
@@ -31,7 +37,10 @@ jobs:
       - run: go test ./go/...
 
   validate:
-    runs-on: ubuntu-latest
+    # Default github runner
+    # runs-on: ubuntu-latest
+    # Self-hosted runner on buildpulse
+    runs-on: bp-ubuntu-latest-x64-2x
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
